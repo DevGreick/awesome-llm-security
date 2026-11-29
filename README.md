@@ -149,6 +149,7 @@ Looking for research papers and academic resources? See [corca-ai/awesome-llm-se
 | [Aegis](https://github.com/sahil-sagwekar2652/aegis) | Open source EDR for AI agents: process, file, network monitoring | 🟡⭐ | 🆓 | [GitHub](https://github.com/sahil-sagwekar2652/aegis) |
 | [Agentic Radar](https://github.com/splx-ai/agentic-radar) | CLI security scanner for agentic AI workflows | 🟡 | 🆓 | [GitHub](https://github.com/splx-ai/agentic-radar) |
 | [Ironheights](https://www.ironheights.dev/) | Local pre-install scanner for agent skills: prompt injection, hidden text, credential reads, persistence | 🟡 | 🆓 | [GitHub](https://github.com/Frank-Masciopinto/ironheights) |
+| [Soloknuckle](https://github.com/z99wE/soloknuckle) | Local production-hygiene gate: secret scanning, command firewall, mutation and flaky-test checks | 🟡 | 🆓 | [GitHub](https://github.com/z99wE/soloknuckle) |
 
 ### MCP Security
 
