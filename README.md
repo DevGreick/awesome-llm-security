@@ -166,6 +166,7 @@ Looking for research papers and academic resources? See [corca-ai/awesome-llm-se
 | [MCP Guardian](https://github.com/eqtylab/mcp-guardian) | Access control and activity monitoring for MCP servers | 🟡 | 🆓 | [GitHub](https://github.com/eqtylab/mcp-guardian) |
 | [MCP Security Checklist](https://github.com/slowmist/MCP-Security-Checklist) | SlowMist's comprehensive checklist for MCP ecosystem | 🟢 | 🆓 | [GitHub](https://github.com/slowmist/MCP-Security-Checklist) |
 | [Secure MCP Gateway](https://github.com/enkryptai/secure-mcp-gateway) | Security wrapper with auth and guardrail enforcement for MCP | 🟡 | 🆓 | [GitHub](https://github.com/enkryptai/secure-mcp-gateway) |
+| [Speakeasy control plane](https://github.com/speakeasy-api/gram) | MCP gateway with identity-based tool permissions, per-action policies, and audit logs | 🟡 | 🆓 | [GitHub](https://github.com/speakeasy-api/gram) |
 | [VITNA](https://github.com/COSTRINITY/vitna-compliance-mcp) | Containment for rogue AI agents: wraps stdio MCP servers so risky tool calls wait for a person; no answer, no run | 🟡 | 💎 | [GitHub](https://github.com/COSTRINITY/vitna-compliance-mcp) |
 | [Vouchity](https://www.vouchity.com) | Trust Score of 0 to 100 for MCP servers, built from public GitHub and npm data. Agents can check it before installing. | 🟡 | 💎 | [Website](https://www.vouchity.com) |
 
