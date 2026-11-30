@@ -17,7 +17,9 @@ Curated by [DevGreick](https://github.com/DevGreick)
 
 ## Why This List?
 
-LLM security is moving fast — new tools, attack vectors, and frameworks appear every week. This list is **practitioner-first**, organized by what you're trying to do, with pricing, maturity badges, opinionated stacks, and getting-started paths. Every entry is something you can install and run today.
+LLM security is moving fast, new tools, attack vectors, and frameworks appear every week. This list is **practitioner-first**, organized by what you're trying to do, with pricing, maturity badges, opinionated stacks, and getting-started paths. Every entry is something you can install and run today.
+
+Looking for research papers and academic resources? See [corca-ai/awesome-llm-security](https://github.com/corca-ai/awesome-llm-security). This list focuses on tools you can deploy.
 
 
 ## Contents
@@ -33,6 +35,7 @@ LLM security is moving fast — new tools, attack vectors, and frameworks appear
   - [PII & Data Leakage Prevention](#pii--data-leakage-prevention)
 - [Agent & MCP Security](#agent--mcp-security)
   - [Agent Scanners](#agent-scanners)
+  - [Agent Runtime Controls](#agent-runtime-controls)
   - [MCP Security](#mcp-security)
   - [Sandboxing & Isolation](#sandboxing--isolation)
 - [Model Security](#model-security)
@@ -56,9 +59,9 @@ LLM security is moving fast — new tools, attack vectors, and frameworks appear
 >
 > | Badge | Meaning |
 > |-------|---------|
-> | 🟢 | Production-ready / Mature |
-> | 🟡 | Beta / Active development |
-> | 🔴 | Alpha / Experimental |
+> | 🟢 | Production-ready: stable releases (1.0+ or equivalent), active maintenance, real-world adoption |
+> | 🟡 | Beta: pre-1.0 or fast-changing API, actively maintained |
+> | 🔴 | Alpha / Experimental: early stage, few releases, or core features untested |
 > | ⭐ | Tested by [DevGreick](https://github.com/DevGreick) |
 > | 🆓 | Free / Open Source |
 > | 💎 | Freemium (free tier + paid features) |
@@ -146,15 +149,26 @@ LLM security is moving fast — new tools, attack vectors, and frameworks appear
 |------|-------------|----------|---------|------|
 | [Aegis](https://github.com/sahil-sagwekar2652/aegis) | Open source EDR for AI agents: process, file, network monitoring | 🟡⭐ | 🆓 | [GitHub](https://github.com/sahil-sagwekar2652/aegis) |
 | [Agentic Radar](https://github.com/splx-ai/agentic-radar) | CLI security scanner for agentic AI workflows | 🟡 | 🆓 | [GitHub](https://github.com/splx-ai/agentic-radar) |
+| [Ironheights](https://www.ironheights.dev/) | Local pre-install scanner for agent skills: prompt injection, hidden text, credential reads, persistence | 🟡 | 🆓 | [GitHub](https://github.com/Frank-Masciopinto/ironheights) |
+
+### Agent Runtime Controls
+
+| Name | Description | Maturity | Pricing | Link |
+|------|-------------|----------|---------|------|
+| [HOL Guard](https://hol.org/guard) | Local policy checks and approvals for coding-agent tool actions; host integration and coverage vary. | 🟡 | 🆓 | [GitHub](https://github.com/hashgraph-online/hol-guard) |
 
 ### MCP Security
 
 | Name | Description | Maturity | Pricing | Link |
 |------|-------------|----------|---------|------|
+| [Arcjet](https://arcjet.com) | Security SDK that detects prompt injection and sensitive data in agent tool calls and MCP handlers | 🟢 | 💎 | [GitHub](https://github.com/arcjet/arcjet-js) |
+| [mcp-gatehouse](https://nickgeorgeai.com/open-source/mcp-gatehouse) | Permission tiers, approval gates and redacting audit log enforced inside Python MCP servers | 🟡 | 🆓 | [GitHub](https://github.com/nickgeorgeseo/mcp-gatehouse) |
 | [MCP Guardian](https://github.com/eqtylab/mcp-guardian) | Access control and activity monitoring for MCP servers | 🟡 | 🆓 | [GitHub](https://github.com/eqtylab/mcp-guardian) |
 | [MCP Security Checklist](https://github.com/slowmist/MCP-Security-Checklist) | SlowMist's comprehensive checklist for MCP ecosystem | 🟢 | 🆓 | [GitHub](https://github.com/slowmist/MCP-Security-Checklist) |
 | [Secure MCP Gateway](https://github.com/enkryptai/secure-mcp-gateway) | Security wrapper with auth and guardrail enforcement for MCP | 🟡 | 🆓 | [GitHub](https://github.com/enkryptai/secure-mcp-gateway) |
 | [Speakeasy control plane](https://github.com/speakeasy-api/gram) | MCP gateway with identity-based tool permissions, per-action policies, and audit logs | 🟡 | 🆓 | [GitHub](https://github.com/speakeasy-api/gram) |
+| [VITNA](https://github.com/COSTRINITY/vitna-compliance-mcp) | Containment for rogue AI agents: wraps stdio MCP servers so risky tool calls wait for a person; no answer, no run | 🟡 | 💎 | [GitHub](https://github.com/COSTRINITY/vitna-compliance-mcp) |
+| [Vouchity](https://www.vouchity.com) | Trust Score of 0 to 100 for MCP servers, built from public GitHub and npm data. Agents can check it before installing. | 🟡 | 💎 | [Website](https://www.vouchity.com) |
 
 ### Sandboxing & Isolation
 
@@ -162,6 +176,7 @@ LLM security is moving fast — new tools, attack vectors, and frameworks appear
 |------|-------------|----------|---------|------|
 | [E2B](https://e2b.dev/) | Sandboxed cloud environments for AI agents and code execution | 🟢 | 💎 | [GitHub](https://github.com/e2b-dev/e2b) |
 | [KubeStellar Console](https://github.com/kubestellar/console) | Multi-cluster Kubernetes dashboard with Kyverno policy enforcement, RBAC visualization, supply chain security, and AI/LLM workload access controls. CNCF Sandbox project | 🟡 | 🆓 | [GitHub](https://github.com/kubestellar/console) |
+| [Sandscale](https://sandscale.dev/) | Firecracker microVM sandboxes for AI agents with tool call approvals, DLP and audit log | 🟡 | 💎 | [GitHub](https://github.com/sandscale) |
 | [ShellWard](https://github.com/jnMetaCode/shellward) | AI Agent Security Middleware with 8-layer defense, zero deps | 🟡 | 🆓 | [GitHub](https://github.com/jnMetaCode/shellward) |
 
 ---
@@ -236,6 +251,7 @@ Enterprise-grade platforms for teams that need managed LLM security at scale.
 | [HiddenLayer](https://hiddenlayer.com/) | AI security platform for model protection and threat detection | 🟢 | 💰 | [Website](https://hiddenlayer.com/) |
 | [Lakera](https://www.lakera.ai/) | Real-time AI security API with prompt injection firewall | 🟢 | 💰 | [Website](https://www.lakera.ai/) |
 | [Lasso Security](https://www.lasso.security/) | LLM security for enterprise with data leakage prevention | 🟢 | 💰 | [Website](https://www.lasso.security/) |
+| [Prediction Guard](https://predictionguard.com/) | Self-hosted control plane for AI agents: identity, inline controls on model and MCP calls, quarantine | 🟢 | 💰 | [Website](https://predictionguard.com/) |
 | [Prompt Security](https://www.prompt.security/) | GenAI security platform protecting inputs, outputs, and model access | 🟢 | 💰 | [Website](https://www.prompt.security/) |
 | [Robust Intelligence](https://www.robustintelligence.com/) | AI firewall and continuous validation for production models | 🟢 | 💰 | [Website](https://www.robustintelligence.com/) |
 
