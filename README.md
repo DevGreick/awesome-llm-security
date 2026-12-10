@@ -161,6 +161,7 @@ Looking for research papers and academic resources? See [corca-ai/awesome-llm-se
 
 | Name | Description | Maturity | Pricing | Link |
 |------|-------------|----------|---------|------|
+| [AgentTaint](https://github.com/Marouane2005/AgentTaint) | Stdio MCP proxy that traces where tool-call arguments came from, then allows, confirms or blocks | 🟡 | 💎 | [GitHub](https://github.com/Marouane2005/AgentTaint) |
 | [Arcjet](https://arcjet.com) | Security SDK that detects prompt injection and sensitive data in agent tool calls and MCP handlers | 🟢 | 💎 | [GitHub](https://github.com/arcjet/arcjet-js) |
 | [mcp-gatehouse](https://nickgeorgeai.com/open-source/mcp-gatehouse) | Permission tiers, approval gates and redacting audit log enforced inside Python MCP servers | 🟡 | 🆓 | [GitHub](https://github.com/nickgeorgeseo/mcp-gatehouse) |
 | [MCP Guardian](https://github.com/eqtylab/mcp-guardian) | Access control and activity monitoring for MCP servers | 🟡 | 🆓 | [GitHub](https://github.com/eqtylab/mcp-guardian) |
